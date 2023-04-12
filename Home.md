@@ -7,5 +7,5 @@
 | Germany, Thuringia | dgm1 | xyz | [Geoportal-th.de](https://www.geoportal-th.de/de-de/Downloadbereiche/Download-Offene-Geodaten-Th%C3%BCringen/Download-H%C3%B6hendaten) | ? | German language only | free |
 | France | RGE Alti | geotiff | [IGN](https://geoservices.ign.fr/rgealti) | ? | French language only | free |
 | Poland | DTM_PL-KRON86-NH_TIFF | geotiff | [geoportal.gov.pl](https://mapy.geoportal.gov.pl/imap/Imgp_2.html?gpmap=gp0) | ? | mix of Polish/English | free
-| Hungary | DTM 5 | geotiff or xyz | [geoshop.hu](https://geoshop.hu) | ? | English | 1200 HUF / km2 + VAT
+| Hungary | DTM 5 | geotiff or xyz | [geoshop.hu](https://geoshop.hu) | 23700 | English | 1200 HUF / km2 + VAT
 
