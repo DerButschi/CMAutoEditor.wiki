@@ -8,4 +8,5 @@
 | France | RGE Alti | geotiff | [IGN](https://geoservices.ign.fr/rgealti) | ? | French language only | free |
 | Poland | DTM_PL-KRON86-NH_TIFF | geotiff | [geoportal.gov.pl](https://mapy.geoportal.gov.pl/imap/Imgp_2.html?gpmap=gp0) | ? | mix of Polish/English | free
 | Hungary | DTM 5 | geotiff or xyz | [geoshop.hu](https://geoshop.hu) | 23700 | English | 1200 HUF / km2 + VAT
+| Belgium | DTM 20 | geotiff | [geo.be](https://data.gov.be/en/dataset/6657e6da-7345-416f-bef6-c6a8b2def9bd) | ? | English | free |
 
